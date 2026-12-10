@@ -1,6 +1,6 @@
-# Use Go 1.26.11 as the base image for building. The official images set
+# Use Go 1.26.12 as the base image for building. The official images set
 # GOTOOLCHAIN=local, so this has to be at least the version go.mod asks for.
-FROM golang:1.26.11@sha256:957952ae74dc010608717144399a59a2c6e82ea03d63be1c7ff6577c5a135f93 AS builder
+FROM golang:1.26.12@sha256:805f66418d40714e1e2d270cf9f67d6e5e058bb059f0a39d3e51e924b27e33a8 AS builder
 
 # Copy go mod and sum files
 COPY go.mod go.sum ./
